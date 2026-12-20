@@ -1,0 +1,21 @@
+{
+  "out": "D:\\Lab3_SetFit\\results\\run_20261220_222432",
+  "local_data": null,
+  "model": "intfloat/multilingual-e5-small",
+  "device": "cuda",
+  "seed": 42,
+  "test_per_class": 100,
+  "batch": 16,
+  "max_length": 256,
+  "epochs": 1,
+  "iterations": 4,
+  "lr": 2e-05,
+  "max_steps": -1,
+  "threads": 6,
+  "save_models": false,
+  "model_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "model_id": "intfloat/multilingual-e5-small",
+  "dataset_id": "data-silence/rus_news_classifier",
+  "torch": "2.6.0+cu124",
+  "hardware": "NVIDIA GeForce RTX 4070 Ti SUPER"
+}
