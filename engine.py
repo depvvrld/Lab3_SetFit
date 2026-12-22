@@ -119,8 +119,6 @@ def main(args):
     dump(out/"example.json",example)
     from compact_results import summarize
     summarize(out)
-    from report_docx import build
-    build(out,out/"Отчет_ЛР3_результаты.docx")
     print("Готово: "+str(out),flush=True)
 
 def parser():

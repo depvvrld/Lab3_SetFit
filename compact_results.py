@@ -120,12 +120,6 @@ def compact(source, destination=None):
         if not (target/"comparison.png").is_file() or not (target/"comparison.csv").is_file() or any(not (target/f"{m}_{n}"/"confusion.png").is_file() for m,n in EXPECTED):
             from reports import export
             export(target)
-        if not (target/"Отчет_ЛР3_результаты.docx").is_file():
-            try:
-                from report_docx import build
-                build(target,target/"Отчет_ЛР3_результаты.docx")
-            except Exception as exc:
-                print(f"Предупреждение: отчёт Word не создан ({exc}). Метрики и графики сохранены.")
         target.rename(destination)
     return destination
 
